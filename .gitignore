@@ -43,7 +43,3 @@ Thumbs.db
 
 # Logs
 *.log
-
-# Gesprekstool: bouwresultaten
-gesprekstool/bin/
-gesprekstool/pakket/
